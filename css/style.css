@@ -6,13 +6,13 @@
 }
 
 :root {
-    --primary-color: #8B7355; /* 深金色 - 典雅高贵 */
-    --secondary-color: #FFFDD0; /* 奶油色 - 温暖 */
-    --dark-color: #333333; /* 深灰色 - 文字 */
-    --light-color: #F8F5F0; /* 浅米色/象牙色 - 古典欧洲风格背景 */
-    --accent-color: #A0522D; /* 棕褐色 - 强调 */
-    --white-color: #FFFFFF; /* 白色 - 背景 */
-    --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --primary-color: #1A374D; /* 钢青 - 沉稳大气 */
+    --secondary-color: #F9F7F7; /* 薰衣草 - 温暖 */
+    --dark-color: #2C3333; /* 深灰色 - 文字 */
+    --light-color: #E8EAE6; /* 爱丽丝蓝 - 古典欧洲风格背景 */
+    --accent-color: #607EAA; /* 酒红 - 强调 */
+    --white-color: #FFFFFF; /* 珍珠白 - 背景 */
+    --shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
     --transition: all 0.3s ease;
 }
 
@@ -21,7 +21,7 @@ body {
     font-family: 'Lato', sans-serif;
     line-height: 1.6;
     color: var(--dark-color);
-    background-color: #525252; /* 设置与首页hero区域相同的深色背景 */
+    background-color: #393E46; /* 设置与首页hero区域相同的深色背景 */
     position: relative;
     min-height: 100vh;
     margin: 0;
@@ -40,7 +40,7 @@ body::before {
     background-size: 700px 700px;
     background-position: center center;
     background-repeat: repeat;
-    opacity: 0.35; /* 稍低于首页，避免影响内容可读性 */
+    opacity: 0.6; /* 稍低于首页，避免影响内容可读性 */
     z-index: 0; /* 确保背景在内容下方 */
     pointer-events: none; /* 确保背景不干扰页面交互 */
 }
@@ -51,7 +51,7 @@ body::before {
 .media-main,
 .schedule-main {
     position: relative; /* 确保定位上下文 */
-    background-color: #525252; /* 设置与首页hero区域相同的深色背景 */
+    background-color: #393E46; /* 设置与首页hero区域相同的深色背景 */
     z-index: 1; /* 确保内容在背景之上 */
 }
 
@@ -65,14 +65,14 @@ body::before {
     left: 0;
     right: 0;
     bottom: 0;
-    background-color: rgba(82, 82, 82, 0.8); /* 半透明深色覆盖 */
+    background-color: rgba(57, 62, 70, 0.85); /* 半透明深色覆盖 */
     z-index: -1; /* 确保覆盖层在内容下方，但在全局背景之上 */
     pointer-events: none; /* 确保不干扰交互 */
 }
 
 /* 演出页面整体容器样式 */
 .schedule-content-container {
-    background-color: rgba(255, 251, 235, 0.95); /* 米白色半透明背景 */
+    background-color: rgba(249, 243, 230, 0.95); /* 米白色半透明背景 */
     border-radius: 8px; /* 圆角效果 */
     padding: 20px;
     margin-bottom: 30px;
@@ -273,7 +273,7 @@ body > * {
 
  .lang-btn:hover {
     color: var(--primary-color);
-    background-color: #F0E6D2;
+    background-color: var(--secound-color);
     transform: translateY(-1px);
     box-shadow: var(--shadow);
 }
@@ -293,35 +293,35 @@ body > * {
 /* about页面背景 */
 .about-main {
     position: relative;
-    background-color: #525252; /* 设置偏黑色的深色背景 */
+    background-color: #4A4A4A; /* 设置偏黑色的深色背景 */
     overflow: hidden;
 }
 
 /* media页面背景 */
 .media-main {
     position: relative;
-    background-color: #525252; /* 设置偏黑色的深色背景 */
+    background-color: #4A4A4A; /* 设置偏黑色的深色背景 */
     overflow: hidden;
 }
 
 /* schedule页面背景 */
 .schedule-main {
     position: relative;
-    background-color: #525252; /* 设置偏黑色的深色背景 */
+    background-color: #4A4A4A; /* 设置偏黑色的深色背景 */
     overflow: hidden;
 }
 
 /* contact页面背景 */
 .contact-main {
     position: relative;
-    background-color: #525252; /* 设置偏黑色的深色背景 */
+    background-color: #4A4A4A; /* 设置偏黑色的深色背景 */
     overflow: hidden;
 }
 
 /* 英雄区域背景 */
 .hero {
     position: relative;
-    background-color: #525252; /* 设置偏黑色的深色背景 */
+    background-color: #4A4A4A; /* 设置偏黑色的深色背景 */
     overflow: hidden;
     min-height: 90vh; /* 增加header高度，占视口高度的90% */
     margin-bottom: 0; /* 缩小header的下边距 */
@@ -623,18 +623,18 @@ body > * {
     }
     
     .hero-content-group {
-        align-items: center; /* 小屏幕上也保持子元素垂直居中 */
-        justify-content: center;
+        align-items: flex-start; /* 小屏幕上也保持子元素垂直居中 */
+        justify-content: flex-start;
         max-width: 95%; /* 小屏幕上增加最大宽度 */
     }
     
     .hero-text {
-        text-align: center;
-        align-items: center;
+        text-align: left;
+        align-items: flex-start;
     }
     
     .hero-text .btn {
-        align-self: center;
+        align-self: left;
     }
     
     .hero-slider {
@@ -661,24 +661,24 @@ body > * {
 @media (max-width: 576px) {
     .hero-container {
         align-items: center; /* 超小屏幕上也保持垂直居中 */
-        justify-content: center;
+        justify-content: flex-start;
         padding: 1rem 0.5rem; /* 超小屏幕上减少内边距 */
     }
     
     .hero-content-group {
         align-items: center; /* 超小屏幕上也保持子元素垂直居中 */
-        justify-content: center;
+        justify-content: flex-start;
         max-width: 100%; /* 超小屏幕上使用全宽 */
         gap: 20px; /* 超小屏幕上固定较小间距 */
     }
     
     .hero-text {
-        text-align: center;
+        text-align: left;
         align-items: center;
     }
     
     .hero-text .btn {
-        align-self: center;
+        align-self: left;
     }
     
     .hero-title {
